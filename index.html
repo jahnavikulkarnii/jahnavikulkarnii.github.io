@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jahnavi Kulkarni · Chemical engineering student who builds software</title>
+  <meta name="description" content="Jahnavi Kulkarni, B.Tech Chemical Engineering at MIT-WPU, Pune. Projects: Orbit (issue tracker), EcoSentinel India (flood-to-fever simulator), Crucible (coding-task foundry), ResearchFlow AI." />
+  <meta property="og:title" content="Jahnavi Kulkarni" />
+  <meta property="og:description" content="Chemical engineering student at MIT-WPU, Pune, building simulators, research tools and web apps." />
+  <meta property="og:url" content="https://jahnavikulkarnii.github.io/" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235b5bd6'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='white' text-anchor='middle'%3EJK%3C/text%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #fbfbfc; --surface: #ffffff; --text: #16171a; --muted: #5d6068; --faint: #8b8e96;
+      --border: #e4e5e9; --accent: #5b5bd6; --accent-soft: #5b5bd61a; --ok: #1f9d55;
+      --radius: 12px;
+      --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1013; --surface: #16171b; --text: #ececef; --muted: #a1a4ad; --faint: #6f727b;
+        --border: #26282e; --accent: #8b8bf0; --accent-soft: #8b8bf01f; --ok: #46c37b;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--font); }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+    .wrap { max-width: 860px; margin: 0 auto; padding-inline: 24px; }
+    .skip { position: absolute; left: -999px; top: 8px; background: var(--surface); padding: 8px 12px; border-radius: 8px; }
+    .skip:focus { left: 8px; }
+
+    header.hero { padding-block: 72px 40px; }
+    .eyebrow { font: 600 13px/1 var(--mono); color: var(--accent); letter-spacing: .02em; margin: 0 0 14px; }
+    h1 { font-size: clamp(32px, 5vw, 44px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 16px; }
+    .lede { font-size: 18px; color: var(--muted); max-width: 640px; margin: 0 0 24px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+    .links a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--border);
+      border-radius: 999px; background: var(--surface); color: var(--text); text-decoration: none; font-size: 14px; }
+    .links a:hover { border-color: var(--accent); }
+    .links svg { width: 16px; height: 16px; fill: currentColor; }
+
+    nav.top { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 85%, transparent);
+      backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    nav.top .wrap { display: flex; gap: 20px; align-items: center; height: 52px; overflow-x: auto; }
+    nav.top a { color: var(--muted); text-decoration: none; font-size: 14px; white-space: nowrap; }
+    nav.top a:hover { color: var(--text); }
+    nav.top .me { color: var(--text); font-weight: 600; margin-right: auto; }
+
+    section { padding-block: 40px; border-top: 1px solid var(--border); }
+    h2 { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--faint); margin: 0 0 20px; font-weight: 600; }
+
+    .projects { display: grid; gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
+    .card-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; margin-bottom: 6px; }
+    .card h3 { font-size: 19px; margin: 0; letter-spacing: -0.01em; }
+    .where { font-size: 13px; color: var(--faint); }
+    .card p { margin: 6px 0 12px; color: var(--muted); }
+    .card ul { margin: 0 0 14px; padding-left: 18px; color: var(--muted); font-size: 15px; }
+    .card li { margin: 3px 0; }
+    .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; font-size: 14px; }
+    .stack { display: flex; flex-wrap: wrap; gap: 6px; margin-right: auto; }
+    .chip { font: 12px/1 var(--mono); padding: 5px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--text); }
+    .status { font-size: 12px; font-weight: 600; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
+    .status.live { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 40%, transparent); }
+
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .plain { margin: 0; padding-left: 18px; color: var(--muted); }
+    .plain li { margin: 6px 0; }
+    .plain strong { color: var(--text); font-weight: 600; }
+    dl.roles { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 20px; }
+    dl.roles dt { color: var(--faint); font: 13px/1.6 var(--mono); white-space: nowrap; }
+    dl.roles dd { margin: 0; }
+    dl.roles span { color: var(--muted); }
+
+    footer { padding-block: 32px 56px; border-top: 1px solid var(--border); color: var(--faint); font-size: 14px; }
+
+    @media (max-width: 640px) {
+      header.hero { padding-block: 48px 28px; }
+      .two { grid-template-columns: 1fr; }
+      dl.roles { grid-template-columns: 1fr; gap: 2px; }
+      dl.roles dd { margin-bottom: 10px; }
+      nav.top .hide-sm { display: none; }
+    }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="top" aria-label="Sections">
+    <div class="wrap">
+      <a class="me" href="#top">Jahnavi Kulkarni</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#roles" class="hide-sm">Roles</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <header class="hero wrap" id="top">
+      <p class="eyebrow">Chemical Engineering · MIT-WPU, Pune</p>
+      <h1>Jahnavi Kulkarni</h1>
+      <p class="lede">
+        Third-year B.Tech chemical engineering student who also builds software: simulators for real
+        engineering problems, AI-assisted research tools and clean, keyboard-friendly web apps.
+        On the lab side I work on materials for water and energy.
+      </p>
+      <ul class="links" id="contact">
+        <li><a href="https://github.com/jahnavikulkarnii"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/jahnavikulkarni"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.18 0h13.64C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.18 1.15H1.18C.52 16 0 15.48 0 14.85V1.15zm4.94 12.24V6.17H2.54v7.22h2.4zM3.74 5.18c.84 0 1.36-.55 1.36-1.25-.02-.71-.52-1.25-1.34-1.25-.82 0-1.36.54-1.36 1.25 0 .7.52 1.25 1.33 1.25h.01zm2.53 8.21h2.4V9.36c0-.22.02-.43.08-.59.18-.43.57-.88 1.23-.88.87 0 1.22.66 1.22 1.63v3.87h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.27 0-1.84.7-2.16 1.19v.02h-.02l.02-.02V6.17h-2.4c.03.68 0 7.22 0 7.22z"/></svg>LinkedIn</a></li>
+        <li><a href="mailto:sk.jahnavi06@gmail.com"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3h13A1.5 1.5 0 0116 4.5v7a1.5 1.5 0 01-1.5 1.5h-13A1.5 1.5 0 010 11.5v-7A1.5 1.5 0 011.5 3zm0 1.2v.2L8 8.6l6.5-4.2v-.2a.3.3 0 00-.3-.2H1.8a.3.3 0 00-.3.2zm13 1.6L8.3 9.8a.6.6 0 01-.6 0L1.5 5.8v5.7c0 .17.13.3.3.3h12.4a.3.3 0 00.3-.3V5.8z"/></svg>sk.jahnavi06@gmail.com</a></li>
+      </ul>
+    </header>
+
+    <section class="wrap" id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+      <div class="projects">
+
+        <article class="card">
+          <div class="card-head">
+            <h3>Orbit</h3>
+            <span class="where">Clone Hackathon 2026 practice build</span>
+            <span class="status live">Live</span>
+          </div>
+          <p>A clean-room, Linear-style issue tracker. Written from scratch, without copying any of Linear's code or styles.</p>
+          <ul>
+            <li>Undo and redo through a pure reducer with two history stacks</li>
+            <li>List and kanban board with drag and drop, labels, filters and sorting</li>
+            <li>Command palette, keyboard shortcuts, a shareable link for every issue</li>
+            <li>Unit tests and lint run on every push; nothing deploys if they fail</li>
+          </ul>
+          <div class="meta">
+            <span class="stack"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Tailwind</span><span class="chip">Vite</span><span class="chip">Vitest</span></span>
+            <a href="https://jahnavikulkarnii.github.io/orbit/">Open app</a>
+            <a href="https://github.com/jahnavikulkarnii/orbit">Code</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>EcoSentinel India</h3>
+            <span class="where">SEVA FIRST Innovation Challenge 2026</span>
+            <span class="status live">Live</span>
+          </div>
+          <p>A flood-to-fever risk simulator for five sites on Pune's Ambil Odha nala. It shows a ward office where to send pumps and health teams first.</p>
+          <ul>
+            <li>Runoff by the Rational Method; sewage fraction estimated two independent ways (hydraulic dilution and conductivity mixing)</li>
+            <li>Flags possible unrecorded discharges when the two estimates disagree</li>
+            <li>Faecal coliform compared with the CPCB bathing limit; ranked action list by risk</li>
+            <li>Status: simulation with illustrative inputs; the sensor hardware is not built yet</li>
+          </ul>
+          <div class="meta">
+            <span class="stack"><span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span></span>
+            <a href="https://jahnavikulkarnii.github.io/ecosentinel-india/">Open simulator</a>
+            <a href="https://github.com/jahnavikulkarnii/ecosentinel-india">Code</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>Crucible</h3>
+            <span class="where">Innodata AI Hackathon · Coding Task Factory track</span>
+          </div>
+          <p>Turns one pinned commit of a real repository (<code>pallets/click</code>) into realistic feature-development tasks for AI coding agents, in the Harbor 0.25 format.</p>
+          <ul>
+            <li>5 tasks, each with measured fail-to-pass and pass-to-pass test lists</li>
+            <li>Mutation testing (mean score 0.967 over 274 mutants) and an anti-reward-hacking red team</li>
+            <li>Deterministic replay: regenerates the same tasks without an API key</li>
+          </ul>
+          <div class="meta">
+            <span class="stack"><span class="chip">Python</span><span class="chip">pytest</span><span class="chip">Docker</span></span>
+            <a href="https://github.com/jahnavikulkarnii/crucible-task-foundry">Code</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>ResearchFlow AI</h3>
+            <span class="where">Personal project</span>
+            <span class="status">Early prototype</span>
+          </div>
+          <p>A research-paper workspace: upload a PDF and read its extracted text in a Streamlit app.</p>
+          <ul>
+            <li>Working now: PDF text extraction (PyMuPDF) and the app layout</li>
+            <li>Planned: structured summaries, questions about a paper, and side-by-side comparison of two papers (the AI model is not connected yet)</li>
+          </ul>
+          <div class="meta">
+            <span class="stack"><span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">PyMuPDF</span></span>
+            <a href="https://github.com/jahnavikulkarnii/researchflow-ai">Code</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="wrap" id="research" aria-labelledby="research-h">
+      <h2 id="research-h">Research</h2>
+      <div class="two">
+        <div>
+          <ul class="plain">
+            <li><strong>Experience:</strong> nanoparticles, photocatalysis, electrolysis and membranes</li>
+            <li><strong>Writing:</strong> a review paper on antimicrobial and antibiotic resistance</li>
+            <li><strong>Interests:</strong> sustainability, energy, and chemical and biotech research</li>
+          </ul>
+        </div>
+        <div>
+          <ul class="plain">
+            <li><strong>Education:</strong> B.Tech Chemical Engineering, Dr. Vishwanath Karad MIT World Peace University, Pune (third year)</li>
+            <li><strong>Software:</strong> Python, JavaScript, HTML, CSS, SQL, Git; learning React, TypeScript and Tailwind</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="roles" aria-labelledby="roles-h">
+      <h2 id="roles-h">Campus roles at MIT-WPU</h2>
+      <dl class="roles">
+        <dt>Sep 2026 –</dt><dd>Research and Innovation Head, <span>AIChE student chapter (member since Aug 2024)</span></dd>
+        <dt>Oct 2026 –</dt><dd>Member, <span>SWE design team</span></dd>
+        <dt>Mar 2026 –</dt><dd>Content developer, <span>E-Cell</span></dd>
+        <dt>Aug 2026 –</dt><dd>Contributor, <span>Tsukiakari Japanese culture club</span></dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>Jahnavi Suraj Kulkarni · Pune, India · Plain HTML and CSS, hosted on GitHub Pages.</p>
+  </footer>
+</body>
+</html>
