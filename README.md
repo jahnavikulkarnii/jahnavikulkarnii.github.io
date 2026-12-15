@@ -8,4 +8,4 @@ One page with my projects, research and campus roles. It is a single `index.html
 - Works on phones (single column under 640px)
 - Keyboard friendly: skip link, visible focus rings, labelled sections
 
-Projects linked from the site: [Orbit](https://github.com/jahnavikulkarnii/orbit), [EcoSentinel India](https://github.com/jahnavikulkarnii/ecosentinel-india), [Crucible](https://github.com/jahnavikulkarnii/crucible-task-foundry), [ResearchFlow AI](https://github.com/jahnavikulkarnii/researchflow-ai).
+Projects linked from the site: [Orbit](https://github.com/jahnavikulkarnii/orbit), [Margin](https://github.com/jahnavikulkarnii/margin), [EcoSentinel India](https://github.com/jahnavikulkarnii/ecosentinel-india), [Crucible](https://github.com/jahnavikulkarnii/crucible-task-foundry), [ResearchFlow AI](https://github.com/jahnavikulkarnii/researchflow-ai).
